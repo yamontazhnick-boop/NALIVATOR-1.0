@@ -99,11 +99,13 @@ a { color: inherit; text-decoration: none; }
 
 /* Мобильная версия */
 @media (max-width: 640px) {
-  .hero-image {
-    max-width: 92%;
-    margin: 20px auto;
-    border-radius: 12px;
+  .hero-image img {
+    aspect-ratio: auto;
+    max-height: 240px;
+    object-fit: contain;
+    background: #0d0d0f;
   }
+}
 
   .hero-image img {
     max-height: 220px;      /* ограничиваем высоту */
