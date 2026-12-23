@@ -79,7 +79,31 @@ a { color: inherit; text-decoration: none; }
   color: var(--muted);
   margin-bottom: 36px;
 }
+.hero-image {
+  width: 100%;
+  max-width: 720px;
+  margin: 32px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+}
 
+.hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+@media (max-width: 640px) {
+  .hero-image {
+    max-width: 100%;
+    margin: 24px auto;
+    border-radius: 12px;
+  }
+}
 .btn {
   display: inline-block;
   padding: 14px 28px;
