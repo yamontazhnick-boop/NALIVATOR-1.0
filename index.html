@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NALIVATOR — автоматический дозатор напитков</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <div class="logo">NALIVATOR</div>
+    <nav class="nav">
+      <a href="#about">О устройстве</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#manual">Инструкция</a>
+      <a href="#video">Видео</a>
+    </nav>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero">
+    <h1>NALIVATOR</h1>
+    <p class="hero-sub">Автоматический дозатор напитков</p>
+    <p class="hero-text">
+      Устройство автоматически определяет наличие рюмок на устройстве
+      и наливает порцию заданного объёма.
+    </p>
+    <a class="btn" href="#manual">Смотреть инструкцию</a>
+  </section>
+
+  <!-- О УСТРОЙСТВЕ -->
+  <section id="about" class="section">
+    <h2>О устройстве</h2>
+    <p>
+      NALIVATOR — настольный автоматический дозатор напитков.
+      Определяет наличие рюмок на платформе, наливает заданный объём
+      и подсвечивает готовые рюмки.
+    </p>
+    <div class="features">
+      <div class="feature">
+        <h3>Автоопределение рюмок</h3>
+        <p>Инфракрасный датчик проверяет ячейки 1–3.</p>
+      </div>
+      <div class="feature">
+        <h3>Точный объём</h3>
+        <p>Порция задаётся кнопками «+» и «-».</p>
+      </div>
+      <div class="feature">
+        <h3>Подсветка</h3>
+        <p>Налитые рюмки подсвечиваются.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ГАЛЕРЕЯ -->
+  <section id="gallery" class="section">
+    <h2>Галерея</h2>
+    <div class="gallery">
+      <img src="assets/images/device-main.jpg" alt="Устройство NALIVATOR" data-full="assets/images/device-main.jpg">
+      <img src="assets/images/device-side.jpg" alt="Вид сбоку" data-full="assets/images/device-side.jpg">
+      <img src="assets/images/panel.jpg" alt="Панель управления" data-full="assets/images/panel.jpg">
+      <img src="assets/images/display.jpg" alt="Дисплей" data-full="assets/images/display.jpg">
+      <img src="assets/images/glasses.jpg" alt="Рюмки на платформе" data-full="assets/images/glasses.jpg">
+    </div>
+  </section>
+
+  <!-- ИНСТРУКЦИЯ -->
+  <section id="manual" class="section">
+    <h2>Краткое руководство пользователя</h2>
+
+    <h3>Комплектация</h3>
+    <table>
+      <tr><th>Наименование</th><th>Количество</th></tr>
+      <tr><td>1. Дозатор напитков (в сборе)</td><td>1 шт.</td></tr>
+      <tr><td>2. Руководство по эксплуатации</td><td>1 шт.</td></tr>
+      <tr><td>3. Шнур USB Type-C</td><td>1 шт.</td></tr>
+      <tr><td>4. Набор из рюмок</td><td>3 шт.</td></tr>
+    </table>
+    <p class="warn">⚠️ Адаптер питания 5 В в комплект не входит!!!</p>
+
+    <h3>Меры предосторожности</h3>
+    <ul>
+      <li>Питайте устройство от адаптера 5 В, ток не менее 2–3 А (зарядка для смартфона).</li>
+      <li>Не используйте для налива газированные и горячие напитки.</li>
+      <li>Используйте рюмки высотой не более 60 мм.</li>
+      <li>Не роняйте устройство и не подвергайте его ударам.</li>
+      <li>Берегите от попадания жидкости на корпус.</li>
+    </ul>
+
+    <h3>Рекомендации</h3>
+    <p>Используйте рюмки из комплекта.</p>
+    <p>Не используйте рюмки из прозрачного стекла — инфракрасный датчик может их не распознать.</p>
+
+    <h3>Панель управления</h3>
+    <table>
+      <tr><th>Кнопка</th><th>Назначение</th></tr>
+      <tr><td>Питание</td><td>Включение устройства</td></tr>
+      <tr><td>Старт</td><td>Запуск налива / прокачка шлангов</td></tr>
+      <tr><td>Кнопка «+»</td><td>Увеличить порцию</td></tr>
+      <tr><td>Кнопка «-»</td><td>Уменьшить порцию</td></tr>
+    </table>
+
+    <h3>Дисплей</h3>
+    <table>
+      <tr><th>Объект</th><th>Описание</th></tr>
+      <tr><td>25 ml</td><td>Объём порции в мл</td></tr>
+      <tr><td>СТАТУС</td><td>Текущее состояние устройства</td></tr>
+      <tr><td>1, 2, 3</td><td>Состояние рюмок на платформе</td></tr>
+      <tr><td>—</td><td>Рюмки нет (ячейка пустая)</td></tr>
+      <tr><td>—</td><td>Рюмка обнаружена</td></tr>
+      <tr><td>—</td><td>Рюмка налита</td></tr>
+    </table>
+
+    <h3>Статусы дисплея</h3>
+    <table>
+      <tr><th>Статус</th><th>Описание</th></tr>
+      <tr><td>READY</td><td>Готов к работе</td></tr>
+      <tr><td>MOVE</td><td>Движение к рюмкам, проверка</td></tr>
+      <tr><td>POUR</td><td>Налив</td></tr>
+      <tr><td>PAUSE</td><td>Пауза после налива рюмки</td></tr>
+      <tr><td>DONE</td><td>Налив завершён</td></tr>
+      <tr><td>PRIME</td><td>Прокачка шлангов</td></tr>
+    </table>
+
+    <h3>Подготовка к запуску</h3>
+    <ol>
+      <li>Отстегните трубку от пластиковой защёлки с боковой стороны корпуса, потянув её в противоположную сторону от корпуса.</li>
+      <li>Поверните трубку по часовой стрелке до вертикального состояния.</li>
+      <li>Вставьте трубку в защёлку.</li>
+      <li>Опустите шланг в ёмкость с напитком до дна.</li>
+      <li>Подключите шнур с адаптером питания в гнездо «Type – C» на задней панели устройства.</li>
+    </ol>
+
+    <h3>Запуск</h3>
+    <ol>
+      <li>Включите устройство, нажав на кнопку питания.</li>
+      <li>Подставьте под трубку любую ёмкость.</li>
+      <li>Нажмите и удерживайте кнопку Старт. Через 3 секунды включится помпа и начнёт прогонять воздух из системы. Держите кнопку, пока жидкость не дойдёт до рюмки, затем отпустите — прокачка остановится.</li>
+      <li>Вставьте рюмки в ячейки от 1 до 3.</li>
+      <li>Кнопками «+» и «-» выберите нужное количество миллилитров напитка.</li>
+      <li>Нажмите Старт. Устройство проверит количество рюмок на платформе и наполнит их. После чего налитые рюмки будут подсвечены. Приятного отдыха!</li>
+      <li>После завершения использования вытащите шланг из ёмкости и удалите остатки напитка из системы (см. пункт 3).</li>
+    </ol>
+  </section>
+
+  <!-- ВИДЕО -->
+  <section id="video" class="section">
+    <h2>Видеоинструкция</h2>
+    <div class="video-wrap">
+      <!-- Вариант 1: локальный файл -->
+      <!-- <video controls src="assets/video/instruction.mp4"></video> -->
+
+      <!-- Вариант 2: YouTube (раскомментируйте и вставьте ссылку) -->
+      <!-- <iframe src="https://www.youtube.com/embed/ВАШ_ID" title="Видеоинструкция" allowfullscreen></iframe> -->
+
+      <!-- Заглушка, пока видео не добавлено -->
+      <div class="video-placeholder">Видео будет добавлено позже</div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <p>NALIVATOR · Версия 1.0 · Декабрь 2026</p>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ГАЛЕРЕИ -->
+  <div class="modal" id="modal">
+    <span class="modal-close" id="modalClose">&times;</span>
+    <img class="modal-img" id="modalImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
