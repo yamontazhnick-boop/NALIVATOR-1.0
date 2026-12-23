@@ -20,20 +20,20 @@
   </header>
 
   <!-- ГЛАВНЫЙ ЭКРАН -->
- <section class="hero">
-  <h1>NALIVATOR</h1>
-  <p class="hero-sub">Автоматический дозатор напитков</p>
+  <section class="hero">
+    <h1>NALIVATOR</h1>
+    <p class="hero-sub">Автоматический дозатор напитков</p>
 
-  <div class="hero-image">
-    <img src="assets/images/device-main.jpg" alt="Устройство NALIVATOR">
-  </div>
+    <div class="hero-image">
+      <img src="assets/images/device-main.jpg" alt="Устройство NALIVATOR">
+    </div>
 
-  <p class="hero-text">
-    Устройство автоматически определяет наличие рюмок на устройстве
-    и наливает порцию заданного объёма.
-  </p>
-  <a class="btn" href="#manual">Смотреть инструкцию</a>
-</section>
+    <p class="hero-text">
+      Устройство автоматически определяет наличие рюмок на устройстве
+      и наливает порцию заданного объёма.
+    </p>
+    <a class="btn" href="#manual">Смотреть инструкцию</a>
+  </section>
 
   <!-- О УСТРОЙСТВЕ -->
   <section id="about" class="section">
@@ -59,25 +59,25 @@
     </div>
   </section>
 
-  <!-- ГАЛЕРЕЯ -->
- <section id="gallery" class="section">
-  <h2>Галерея</h2>
+  <!-- ГАЛЕРЕЯ / СЛАЙДЕР -->
+  <section id="gallery" class="section">
+    <h2>Галерея</h2>
 
-  <div class="slider" id="slider">
-    <div class="slider-track" id="sliderTrack">
-      <div class="slide"><img src="assets/images/device-main.jpg" alt="Устройство NALIVATOR"></div>
-      <div class="slide"><img src="assets/images/device-side.jpg" alt="Вид сбоку"></div>
-      <div class="slide"><img src="assets/images/panel.jpg" alt="Панель управления"></div>
-      <div class="slide"><img src="assets/images/display.jpg" alt="Дисплей"></div>
-      <div class="slide"><img src="assets/images/glasses.jpg" alt="Рюмки на платформе"></div>
+    <div class="slider" id="slider">
+      <div class="slider-track" id="sliderTrack">
+        <div class="slide"><img src="assets/images/device-main.jpg" alt="Устройство NALIVATOR"></div>
+        <div class="slide"><img src="assets/images/device-side.jpg" alt="Вид сбоку"></div>
+        <div class="slide"><img src="assets/images/panel.jpg" alt="Панель управления"></div>
+        <div class="slide"><img src="assets/images/display.jpg" alt="Дисплей"></div>
+        <div class="slide"><img src="assets/images/glasses.jpg" alt="Рюмки на платформе"></div>
+      </div>
+
+      <button class="slider-btn prev" id="prevBtn" aria-label="Назад">‹</button>
+      <button class="slider-btn next" id="nextBtn" aria-label="Вперёд">›</button>
+
+      <div class="slider-dots" id="sliderDots"></div>
     </div>
-
-    <button class="slider-btn prev" id="prevBtn" aria-label="Назад">‹</button>
-    <button class="slider-btn next" id="nextBtn" aria-label="Вперёд">›</button>
-
-    <div class="slider-dots" id="sliderDots"></div>
-  </div>
-</section>
+  </section>
 
   <!-- ИНСТРУКЦИЯ -->
   <section id="manual" class="section">
@@ -106,44 +106,54 @@
     <p>Используйте рюмки из комплекта.</p>
     <p>Не используйте рюмки из прозрачного стекла — инфракрасный датчик может их не распознать.</p>
 
-   <h3>Панель управления</h3>
+    <!-- ПАНЕЛЬ УПРАВЛЕНИЯ -->
+    <h3>Панель управления</h3>
 
-<div class="manual-image">
-  <img src="assets/images/panel.jpg" alt="Панель управления">
-  <div class="manual-image-cap">Рис. Панель управления</div>
-</div>
+    <div class="manual-image">
+      <img src="assets/images/panel.jpg" alt="Панель управления">
+      <div class="manual-image-cap">Рис. Панель управления</div>
+    </div>
 
-<table>
-  <tr><th>Кнопка</th><th>Назначение</th></tr>
-  <tr><td>Питание</td><td>Включение устройства</td></tr>
-  <tr><td>Старт</td><td>Запуск налива / прокачка шлангов</td></tr>
-  <tr><td>Кнопка «+»</td><td>Увеличить порцию</td></tr>
-  <tr><td>Кнопка «-»</td><td>Уменьшить порцию</td></tr>
-</table>
+    <table>
+      <tr><th>Кнопка</th><th>Назначение</th></tr>
+      <tr><td>Питание</td><td>Включение устройства</td></tr>
+      <tr><td>Старт</td><td>Запуск налива / прокачка шлангов</td></tr>
+      <tr><td>Кнопка «+»</td><td>Увеличить порцию</td></tr>
+      <tr><td>Кнопка «-»</td><td>Уменьшить порцию</td></tr>
+    </table>
 
+    <!-- ДИСПЛЕЙ -->
     <h3>Дисплей</h3>
 
-<div class="manual-image">
-  <img src="assets/images/display.jpg" alt="Дисплей">
-  <div class="manual-image-cap">Рис. Дисплей</div>
-</div>
+    <div class="manual-image">
+      <img src="assets/images/display.jpg" alt="Дисплей">
+      <div class="manual-image-cap">Рис. Дисплей</div>
+    </div>
 
-<table class="glass-states">
-  <tr><th>Состояние</th><th>Описание</th></tr>
-  <tr>
-    <td><img src="assets/images/state-empty.png" alt="Рюмки нет" class="state-icon"></td>
-    <td>Рюмки нет (ячейка пустая)</td>
-  </tr>
-  <tr>
-    <td><img src="assets/images/state-found.png" alt="Рюмка обнаружена" class="state-icon"></td>
-    <td>Рюмка обнаружена</td>
-  </tr>
-  <tr>
-    <td><img src="assets/images/state-poured.png" alt="Рюмка налита" class="state-icon"></td>
-    <td>Рюмка налита</td>
-  </tr>
-</table>
+    <table>
+      <tr><th>Объект</th><th>Описание</th></tr>
+      <tr><td>25 ml</td><td>Объём порции в мл</td></tr>
+      <tr><td>СТАТУС</td><td>Текущее состояние устройства</td></tr>
+      <tr><td>1, 2, 3</td><td>Состояние рюмок на платформе</td></tr>
+    </table>
 
+    <table class="glass-states">
+      <tr><th>Состояние</th><th>Описание</th></tr>
+      <tr>
+        <td><img src="assets/images/state-empty.png" alt="Рюмки нет" class="state-icon"></td>
+        <td>Рюмки нет (ячейка пустая)</td>
+      </tr>
+      <tr>
+        <td><img src="assets/images/state-found.png" alt="Рюмка обнаружена" class="state-icon"></td>
+        <td>Рюмка обнаружена</td>
+      </tr>
+      <tr>
+        <td><img src="assets/images/state-poured.png" alt="Рюмка налита" class="state-icon"></td>
+        <td>Рюмка налита</td>
+      </tr>
+    </table>
+
+    <!-- СТАТУСЫ ДИСПЛЕЯ -->
     <h3>Статусы дисплея</h3>
     <table>
       <tr><th>Статус</th><th>Описание</th></tr>
@@ -155,6 +165,7 @@
       <tr><td>PRIME</td><td>Прокачка шлангов</td></tr>
     </table>
 
+    <!-- ПОДГОТОВКА К ЗАПУСКУ -->
     <h3>Подготовка к запуску</h3>
     <ol>
       <li>Отстегните трубку от пластиковой защёлки с боковой стороны корпуса, потянув её в противоположную сторону от корпуса.</li>
@@ -164,6 +175,7 @@
       <li>Подключите шнур с адаптером питания в гнездо «Type – C» на задней панели устройства.</li>
     </ol>
 
+    <!-- ЗАПУСК -->
     <h3>Запуск</h3>
     <ol>
       <li>Включите устройство, нажав на кнопку питания.</li>
@@ -177,22 +189,22 @@
   </section>
 
   <!-- ВИДЕО -->
- <section id="video" class="section">
-  <h2>Видеоинструкция</h2>
-  <div class="video-wrap">
-    <video controls playsinline preload="metadata">
-      <source src="assets/video/instruction.mp4" type="video/mp4">
-      Ваш браузер не поддерживает видео.
-    </video>
-  </div>
-</section>
+  <section id="video" class="section">
+    <h2>Видеоинструкция</h2>
+    <div class="video-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="assets/video/instruction.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+      </video>
+    </div>
+  </section>
 
   <!-- ФУТЕР -->
   <footer class="footer">
     <p>NALIVATOR · Версия 1.0 · Декабрь 2026</p>
   </footer>
 
-  <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ГАЛЕРЕИ -->
+  <!-- МОДАЛЬНОЕ ОКНО -->
   <div class="modal" id="modal">
     <span class="modal-close" id="modalClose">&times;</span>
     <img class="modal-img" id="modalImg" src="" alt="">
