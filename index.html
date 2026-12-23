@@ -154,19 +154,15 @@
   </section>
 
   <!-- ВИДЕО -->
-  <section id="video" class="section">
-    <h2>Видеоинструкция</h2>
-    <div class="video-wrap">
-      <!-- Вариант 1: локальный файл -->
-      <video controls src="assets/video/instruction.mp4"></video> 
-
-      <!-- Вариант 2: YouTube (раскомментируйте и вставьте ссылку) -->
-      <!-- <iframe src="https://www.youtube.com/embed/ВАШ_ID" title="Видеоинструкция" allowfullscreen></iframe> -->
-
-      <!-- Заглушка, пока видео не добавлено -->
-      <div class="video-placeholder">Видео будет добавлено позже</div>
-    </div>
-  </section>
+ <section id="video" class="section">
+  <h2>Видеоинструкция</h2>
+  <div class="video-wrap">
+    <video controls playsinline preload="metadata">
+      <source src="assets/video/instruction.mp4" type="video/mp4">
+      Ваш браузер не поддерживает видео.
+    </video>
+  </div>
+</section>
 
   <!-- ФУТЕР -->
   <footer class="footer">
