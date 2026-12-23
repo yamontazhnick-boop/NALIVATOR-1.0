@@ -97,11 +97,17 @@ a { color: inherit; text-decoration: none; }
   object-fit: cover;
 }
 
+/* Мобильная версия */
 @media (max-width: 640px) {
   .hero-image {
-    max-width: 100%;
-    margin: 24px auto;
+    max-width: 92%;
+    margin: 20px auto;
     border-radius: 12px;
+  }
+
+  .hero-image img {
+    max-height: 220px;      /* ограничиваем высоту */
+    object-fit: cover;
   }
 }
 .btn {
