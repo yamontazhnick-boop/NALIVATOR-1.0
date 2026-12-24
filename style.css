@@ -149,7 +149,7 @@ a { color: inherit; text-decoration: none; }
 
 .feature {
   /*background: var(--bg-soft);*/
-  background: #FFFF0005;
+  background: #004552;
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 20px;
