@@ -148,7 +148,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .feature {
-  background: #FFFF0020;
+  background: var(--bg-soft);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 20px;
@@ -157,13 +157,13 @@ a { color: inherit; text-decoration: none; }
 
 /* 1-й блок — без изменений при наведении */
 .feature:nth-child(1):hover {
-  background: #FFFF0020;
+ background: var(--bg-soft);
   border-color: var(--border);
 }
 
 /* 2-й блок — #6f008a */
 .feature:nth-child(2):hover {
-  background: #6f008a;
+  background: var(--bg-soft);
   border-color: #6f008a;
 }
 
@@ -174,7 +174,7 @@ a { color: inherit; text-decoration: none; }
 
 /* 3-й блок — #8a3600 */
 .feature:nth-child(3):hover {
-  background: #8a3600;
+ background: var(--bg-soft);
   border-color: #8a3600;
 }
 
