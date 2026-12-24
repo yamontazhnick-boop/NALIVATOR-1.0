@@ -148,7 +148,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .feature {
-  background: #FFFF0020;
+  background: var(--bg-soft);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 20px;
