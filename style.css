@@ -157,8 +157,8 @@ a { color: inherit; text-decoration: none; }
 
 /* 1-й блок — #00608a */
 .feature:nth-child(1):hover {
-  background: #00608a;
-  border-color: #00608a;
+  background: #b32eff;
+  border-color: #b32eff;
 }
 
 .feature:nth-child(1):hover h3,
@@ -168,8 +168,8 @@ a { color: inherit; text-decoration: none; }
 
 /* 2-й блок — #6f008a */
 .feature:nth-child(2):hover {
-  background: #6f008a;
-  border-color: #6f008a;
+  background: #a9e901;
+  border-color: #a9e901;
 }
 
 .feature:nth-child(2):hover h3,
@@ -179,8 +179,8 @@ a { color: inherit; text-decoration: none; }
 
 /* 3-й блок — #8a3600 */
 .feature:nth-child(3):hover {
-  background: #8a3600;
-  border-color: #8a3600;
+  background: #01e9c1;
+  border-color: #01e9c1;
 }
 
 .feature:nth-child(3):hover h3,
