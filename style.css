@@ -148,11 +148,21 @@ a { color: inherit; text-decoration: none; }
 }
 
 .feature {
-  /*background: var(--bg-soft);*/
-  background: #004552;
+  background: #FFFF0020;
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 20px;
+  transition: all 0.2s;
+}
+
+.feature:hover {
+  background: #00818a;
+  border-color: #00818a;
+}
+
+.feature:hover h3,
+.feature:hover p {
+  color: #0d0d0f;
 }
 
 .feature h3 {
